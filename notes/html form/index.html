@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <body><h1><b>HTML-Only: Mega Application Form </b></h1>
+    <p><strong>Rules:</strong> Use Only valid inpits .All starred fields are required .Read <i>titles</i> for hints.No Javascript</p>
+    <form action="" method="post">
+        <fieldset>
+         <legend>Account</legend>  
+         <label for="Username">*Username<br>
+         <input type="text" required=""></label><br><br>
+         <label for="password">*Password <br>
+         <input type="password" name="id"></label><br><br>
+         <label for="Applying us">*Applying As<br>
+          <select name="applying_as" required="">
+            <option value="">Choose one</option>
+            <option value="Student">Student</option>
+            <option value="employee">Employee</option>
+            <option value="freelancer">Freelancer</option>
+            </select>
+            </label>
+        </fieldset><br>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label>*Full Name<br>
+            <input type="text" name="full name" required=""></label><br><br>
+            <label>*Date Of Birth<br>
+            <input type="date" name="dob" required=""></label><br><br>
+            <label>*Gender<br>
+            <input type="radio" name="gender" value="female" required="">Female
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="other">Other</label><br><br>
+            <label>Govt ID (PAN format)<br>
+            <input type="text" name="pan" pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}" placeholder="ABCDE1234F"></label>
+        </fieldset><br>
+        <fieldset>
+            <legend>Contact &amp; Address</legend>
+            <label>*Email<br>
+            <input type="email" name="email" placeholder="you@example.com" required=""></label><br><br>
+            <label>*Phone(India)<br>
+            <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="+919XXXXXXXXX" required=""></label><br><br>
+            <label>Portfolio URL (HTTPS only)<br>
+            <input type="url" name="portfolio" pattern="https://.*" placeholder="https://example.com"></label><br><br>
+            <label> *Country<br>
+              <input type="text" name="country" placeholder="start typing...." required=""></label><br><br>
+            <label>State/UT(INDIA)<br>
+            <input type="text" name="state" placeholder="e.g., Uttar Pradesh"></label><br><br>
+            <label>PIN Code <br>
+            <input type="text" name="pin code" pattern="[0-9]{6}" placeholder="6-digit PIN"></label><br><br>
+            <label>*Address<br>
+            <textarea name="address" rows="2" placeholder="Flat/House No,Street,Area" required=""></textarea></label> 
+        </fieldset><br>
+        <fieldset>
+            <legend>Education and Skills</legend>
+            <label>*Highest Qualification<br>
+            <select name="qualification" required="">
+             <option value="">Select One</option>
+             <option>High School</option>
+             <option>Intermediate</option>
+             <option>Graduation</option>
+             <option>Post Graduation</option>
+             </select>
+            </label><br><br>
+            <label>CGPA (0-10)<br>
+            <input type="number" name="cgpa" step="0.01" min="0" max="10" placeholder="e.g.,8.23"></label><br><br>
+            <label>*Primary Skill<br>
+            <select name="primary-skill" required="">
+             <option value="">PIck one </option>
+             <option>HTML</option>
+             <option>CSS</option>
+             <option>JavaScript</option>
+             <option>Python</option>
+             <option>C++</option>
+            </select></label><br><br>
+            <label>Other Skills(choose multiple)<br>
+            <select name="other-skills" multiple="" size="6">
+              <option>HTML</option> 
+              <option>CSS</option>
+              <option>JavaScript</option>
+              <option>TypeScript</option>
+              <option>React</option> 
+              <option>Node.js</option>
+            </select></label><br><br>
+            <label>Quick add via datalist<br>
+            <input list="skills" name="quick-skill" placeholder="start typing a skill">
+            <datalist id="skills">
+            <option value="HTML">
+            </option><option value="CSS">
+            </option><option value="JavaScript">
+            </option><option value="Python">
+            </option><option value="React">
+            </option><option value="Node.js">
+            </option></datalist></label>
+        </fieldset><br>
+        <fieldset>
+            <legend>Availability &amp; Preferences</legend>
+            <label>*Earliest Start Date<br>
+            <input type="date" name="start_date" required=""></label><br><br>
+            <label>Preffered Interview Time<br>
+            <input type="time" name="interview_time"></label><br><br>
+            <label>Time Zone<br>
+            <select name="timezone">
+            <option value="IST">Asia/Kolkata(IST)</option>
+            <option value="UTC">UTC</option> 
+            <option value="EST">EST</option>
+            <option value="PST">PST</option></select></label><br><br>
+            <label>Brand Color Preferences<br>
+            <input type="color" name="brand_color"></label><br><br>
+            <label>Expected CTC(Lakhs/year)<br>
+            <input type="range" name="ctc" min="0" step="1" placeholder="e.g., 10">
+            <small>(We know you want 40 )</small></label>
+        </fieldset><br>
+        <fieldset>
+            <legend>Documents</legend>
+            <label>*Upload Resume(PDF)<br>
+            <input type="file" name="resume" accept=".pdf" required=""></label><br><br>
+            <label>Profile Photo (JPG/PNG)<br>
+            <input type="file" name="photo" accept=".jpg,.jpeg,.png"></label>
+        </fieldset><br>
+        <fieldset>
+        <legend>Short Answers</legend>
+        <label>*Why should we consider you?<br>
+        <textarea name="reason" minlength="30" placeholder="Write at least 30 characters..." required=""></textarea></label><br><br>
+        <label>Referral Code(pattern:ABC-1234)<br>
+        <input type="text" name="referral" pattern="[A-Z]{3}-[0-9]{4}" placeholder="ABC-1234"></label>
+        </fieldset><br>
+        <details>
+            <summary>Optional Survey(expand)</summary>
+            <p>You can optionally provide feedback here...</p>
+            <textarea name="survey"></textarea>
+        </details><br>
+        <label>
+            <input type="checkbox" name="confirm" required="">
+            *I confirm all information is accurate and I accept the terms.
+        </label><br><br>
+        <button type="submit">Submit Application</button>
+        <button type="reset">Reset</button>
+        </form>
+
+</body>
+   
+
+
+</body>
+
+</html>

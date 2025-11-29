@@ -1,0 +1,51 @@
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+main{
+    display: flex;
+    gap: 30px;
+    margin-left: 150px;
+}
+div button{
+    margin-top: 10px;
+    font-size: 20px;
+    border: transparent;
+    background-color: transparent;
+}
+.d3 img{
+    height: 35px;
+    margin-right: 50px;
+}
+
+
+.slideshow {
+  width: 1000px;
+  height: 700px;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.slides {
+  display: flex;
+  width: 400%;
+  animation-name: animation;
+  animation: 12s 2s infinite;
+}
+
+.slides img{
+  width: 100%;
+  height: auto;
+}
+
+/* Animation for sliding effect */
+@keyframes animation {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(0); }
+  50% { transform: translateX(-100%); }
+  75% { transform: translateX(-200%); }
+  100% { transform: translateX(-300%); }
+}

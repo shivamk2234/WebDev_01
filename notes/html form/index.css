@@ -1,0 +1,22 @@
+body{
+    background-color: bisque;
+    color: blueviolet;
+}
+fieldset{
+    background-color: rgb(239, 200, 145);
+}
+/* .a2{
+    background-color: rgb(232, 223, 180);
+} */
+ input{
+    background-color:rgb(205, 245, 255)
+ }
+ select{
+    background-color: rgb(205, 245, 255);
+ }
+ textarea{
+    background-color: rgb(205, 245, 255);
+ }
+ button{
+    background-color: azure;
+ }

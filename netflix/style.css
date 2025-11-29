@@ -1,0 +1,76 @@
+
+body{
+    background: url(netflix.jpg) ;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("netflix.jpg");
+    background-size: cover;
+   
+}
+
+
+
+#b2{overflow: hidden;
+    padding: 15px 32px;
+    border-radius: 30%;
+    background-color: transparent;
+    color: aliceblue;
+    border: hidden;
+    position: fixed;
+    top: 0;
+    right: 80px;
+    font-size: larger;
+}
+
+
+
+#s1{color: white;
+    position: fixed;
+    overflow: hidden;
+    top: 0;
+    right: 210px;
+    border-radius: 30%;
+     padding: 10px 32px;
+     background-color: transparent;
+     border: 90px;
+     font-size: larger;
+}
+
+
+
+h1{color: red;
+position: fixed;
+top: 0px;
+left: 100px;}
+
+
+main{color: white;
+text-align: center;
+position: fixed;
+bottom: 360px;
+right: 330px;
+font-size: x-large;
+}
+
+
+
+#I1{text-align:center;
+position:fixed;
+bottom: 300px;
+right: 610px;
+height: 40px;
+width: 390px;
+background-color: rgb(32, 32, 32);
+color: white;}
+
+
+
+#b1{text-align:center;
+position:fixed;
+bottom: 300px;
+right: 380px;
+height: 45px;
+width: 200px;
+background-color: red;
+color: white;}
+
+

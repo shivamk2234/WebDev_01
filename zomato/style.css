@@ -1,0 +1,43 @@
+#a1{color:white;
+    font-size: 80px;
+}
+#a2{color: white;
+    font-size: 60px;
+}
+body{
+    background: url(zomato.jpeg);
+    background-size:cover;
+    overflow:hidden;
+    height: 500px;
+    
+}
+div{
+    margin: 299px;
+    text-align: center;
+}
+button{overflow: hidden;
+    padding: 15px 32px;
+    border-radius: 30%;
+    background-color: transparent;
+    color: aliceblue;
+    border: hidden;
+}
+#b3{position: fixed;
+    overflow: hidden;
+    top: 0;
+    right: 0px;
+   
+}
+#b2{position: fixed;
+    overflow: hidden;
+    top: 0;
+    right:260px;
+}
+#b1{position: fixed;
+    overflow: hidden;
+    top: 0;
+    right: 120px;
+}
+
+
+
